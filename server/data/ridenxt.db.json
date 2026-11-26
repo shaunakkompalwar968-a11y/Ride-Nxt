@@ -1,0 +1,107 @@
+{
+  "users": [
+    {
+      "id": "usr-default",
+      "name": "Rohan Deshmukh",
+      "phone": "+91 98224 81234",
+      "walletBalance": 250,
+      "rating": 4.95,
+      "createdAt": "2026-11-01T10:00:00.000Z"
+    }
+  ],
+  "drivers": [
+    {
+      "id": "drv-01",
+      "name": "Sachin Shinde",
+      "phone": "+91 98224 81234",
+      "rating": 4.92,
+      "totalTrips": 2140,
+      "vehicleType": "bike",
+      "vehicleModel": "Bajaj Pulsar 150",
+      "vehicleNumber": "MH 26 BD 4521",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+      "isOnline": true,
+      "currentLat": 19.1558,
+      "currentLng": 77.312,
+      "walletBalance": 1240,
+      "approved": true,
+      "socketId": "ktn4EsNEqO23FnrSAAAA"
+    },
+    {
+      "id": "drv-02",
+      "name": "Amol Gaikwad",
+      "phone": "+91 94231 67890",
+      "rating": 4.88,
+      "totalTrips": 3890,
+      "vehicleType": "auto",
+      "vehicleModel": "Bajaj RE Compact Auto",
+      "vehicleNumber": "MH 26 EA 7812",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+      "isOnline": true,
+      "currentLat": 19.1605,
+      "currentLng": 77.32,
+      "walletBalance": 2100,
+      "approved": true,
+      "socketId": null
+    }
+  ],
+  "rides": [
+    {
+      "id": "TRIP-9925",
+      "customer": {
+        "id": "usr-default",
+        "name": "Rohan Deshmukh",
+        "phone": "+91 98224 81234",
+        "walletBalance": 250,
+        "rating": 4.95,
+        "createdAt": "2026-11-01T10:00:00.000Z"
+      },
+      "pickup": {
+        "id": "gurudwara",
+        "name": "Takht Sachkhand Sri Hazur Abchalnagar Sahib",
+        "nameMr": "तख्त सचखंड श्री हजूर अबचलनगर साहिब",
+        "nameHi": "तख्त सचखंड श्री हजूर अबचलनगर साहिब",
+        "address": "Gurdwara Road, Nanded-Waghala, Maharashtra 431601",
+        "category": "Spiritual & Heritage",
+        "lat": 19.1528,
+        "lng": 77.319,
+        "googleMapsPlaceId": "ChIJVVVVVRN1zTsRWa3v406-yqQ",
+        "plusCode": "5839+4J Nanded, Maharashtra",
+        "popular": true
+      },
+      "drop": {
+        "id": "railway_station",
+        "name": "Hazur Sahib Nanded Railway Station (NED)",
+        "nameMr": "नांदेड रेल्वे स्टेशन (NED)",
+        "nameHi": "नांदेड़ रेलवे स्टेशन (NED)",
+        "address": "Station Road, Hyder Bagh, Nanded-431601",
+        "category": "Transit Hub",
+        "lat": 19.1605,
+        "lng": 77.3083,
+        "googleMapsPlaceId": "ChIJh8fJ1Wd1zTsRcK04bJk0Wfg",
+        "plusCode": "5865+58 Nanded, Maharashtra",
+        "popular": true
+      },
+      "vehicleType": "bike",
+      "fare": 30,
+      "distanceKm": 1.41,
+      "startOtp": "1141",
+      "status": "REQUESTED",
+      "captainId": null,
+      "paymentMode": "wallet",
+      "createdAt": "2026-11-26T14:41:55.008Z"
+    }
+  ],
+  "walletTransactions": [
+    {
+      "id": "TXN-901",
+      "userId": "usr-default",
+      "type": "CREDIT",
+      "amount": 250,
+      "method": "UPI",
+      "status": "SUCCESS",
+      "date": "2026-11-15T09:00:00.000Z"
+    }
+  ],
+  "supportTickets": []
+}
